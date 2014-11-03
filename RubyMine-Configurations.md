@@ -5,6 +5,10 @@
 5. Set 'Autoscroll from source' in gear-settings on left project bar
 
 ### Live Templates
-Add in templates(shortcuts): Preferences > Live Templates. Expand `user`. Press "+" button on top right. Choose `1. Live Template`. Set `Abbreviation` to shortcut. Add `Description`. Enter full text in `Template Text`. Click `Define` to add a context such as Ruby or Javascript. 
+* Add code templates(shortcuts): Preferences > Live Templates. 
+* Expand `user`. Press "+" button on top right. 
+* Choose `1. Live Template`. Set `Abbreviation` to shortcut. 
+* Add `Description`. Enter full text in `Template Text`. 
+* Click `Define` to add a context such as Ruby or Javascript. 
 
 1. "bp" or "bind" for `binding.pry`
