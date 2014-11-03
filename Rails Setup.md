@@ -9,6 +9,5 @@
 `#Include Factory Girl syntax to simplify syntax from: FactoryGirl.create(:category, name: "Comedy")) to: create(:category, name: "Comedy"))`
 `config.include FactoryGirl::Syntax::Methods`
 
-
 ## Default Gemset
 
