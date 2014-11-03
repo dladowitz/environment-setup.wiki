@@ -6,8 +6,8 @@
 1. Install using documentation: https://github.com/thoughtbot/factory_girl_rails
 2. Add to rails_helper.rb
 
-    Include Factory Girl syntax to simplify syntax from: FactoryGirl.create(:category, name: "Comedy")) to: create(:category, name: "Comedy"))
-  config.include FactoryGirl::Syntax::Methods
+    `Include Factory Girl syntax to simplify syntax from: FactoryGirl.create(:category, name: "Comedy")) to: create(:category, name: "Comedy"))
+  config.include FactoryGirl::Syntax::Methods`
 
 
 ## Default Gemset
