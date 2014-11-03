@@ -7,8 +7,10 @@
 ### Live Templates
 * Add code templates(shortcuts): Preferences > Live Templates. 
 * Expand `user`. Press "+" button on top right. 
-* Choose `1. Live Template`. Set `Abbreviation` to shortcut. 
-* Add `Description`. Enter full text in `Template Text`.
-* Click `Define` to add a context such as Ruby or Javascript.
+* Choose `1. Live Template`. 
+* Set `Abbreviation` to shortcut. 
+* Add `Description`. 
+* Enter full text in `Template Text`.
+* Click `Define` to add a context, such as Ruby
 
 1. "bp" or "bind" for `binding.pry`
