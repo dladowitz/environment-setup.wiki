@@ -15,9 +15,9 @@
 2. Set up config file with: `rails g annotate:install`
 3. set config file to not annotate tests, fixtures and factories.
 
-'exclude_tests'        => "true",
-'exclude_fixtures'     => "true",
-'exclude_factories'    => "true",
+* 'exclude_tests'        => "true",
+* 'exclude_fixtures'     => "true",
+* 'exclude_factories'    => "true",
 
 ## Default Gemset
 
