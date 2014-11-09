@@ -21,10 +21,9 @@
 
 ## Default Gemset
 
-
 group :development do
-  gem 'annotate'
-  gem 'awesome_print'
-  gem 'better_errors'
-  gem 'spring'
+*   gem 'annotate'
+*   gem 'awesome_print'
+*   gem 'better_errors'
+*   gem 'spring'
 end
