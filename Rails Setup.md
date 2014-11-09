@@ -9,5 +9,22 @@
 `#Include Factory Girl syntax to simplify syntax from: FactoryGirl.create(:category, name: "Comedy")) to: create(:category, name: "Comedy"))`
 `config.include FactoryGirl::Syntax::Methods`
 
+## Annotate
+
+1. Add 'gem install Annotate' to gem file.
+2. Set up config file with: `rails g annotate:install`
+3. set config file to not annotate tests, fixtures and factories.
+
+      'exclude_tests'        => "true",
+      'exclude_fixtures'     => "true",
+      'exclude_factories'    => "true",
+
 ## Default Gemset
 
+
+group :development do
+  gem 'annotate'
+  gem 'awesome_print'
+  gem 'better_errors'
+  gem 'spring'
+end
