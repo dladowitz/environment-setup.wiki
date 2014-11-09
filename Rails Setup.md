@@ -26,4 +26,3 @@ group :development do
 *   gem 'awesome_print'
 *   gem 'better_errors'
 *   gem 'spring'
-end
