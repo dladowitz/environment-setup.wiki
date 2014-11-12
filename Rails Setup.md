@@ -26,6 +26,7 @@
 * gem 'rails', '4.1.6'
 
 * gem 'bcrypt'
+* gem 'cancancan', '~> 1.9'
 
 group :development do
 *   gem 'annotate'
