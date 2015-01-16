@@ -10,7 +10,7 @@
 * Disable 'unnecessary return statement'
 
 ### Live Templates
-* Add code templates(shortcuts): Preferences > Live Templates. 
+* Add code templates (shortcuts): Preferences > Editor > Live Templates. 
 * Expand `user`. Press "+" button on top right. 
 * Choose `1. Live Template`. 
 * Set `Abbreviation` to shortcut. 
