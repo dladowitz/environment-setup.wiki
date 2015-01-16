@@ -13,7 +13,7 @@
 
 1. Add `gem 'annotate'` to gem file.
 2. Set up config file with: `rails g annotate:install`
-3. set config file to not annotate tests, fixtures and factories.
+3. set config file to not annotate tests, fixtures and factories(auto_annotate_models.rake).
 
 * 'exclude_tests'        => "true",
 * 'exclude_fixtures'     => "true",
