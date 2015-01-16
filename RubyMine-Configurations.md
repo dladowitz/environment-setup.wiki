@@ -1,7 +1,7 @@
 ### General Configs
 1. Create new Scheme based on 'Darcula'. Set font size to 14.
 2. Set up Pivotal Keybindings: https://github.com/pivotal/pivotal_ide_prefs
-3. Change the Ruby SDK: Preferences > Ruby SDK and Gems. Set to correct version.
+3. Change the Ruby SDK: Preferences > Ruby SDK and Gems. Set to correct version of Ruby being used.
 4. Set 'Autoscroll from source' in gear-settings on left project bar
 
 ### Inspections (Linting)
