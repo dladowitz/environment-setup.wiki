@@ -5,9 +5,9 @@
 4. Set 'Autoscroll from source' in gear-settings on left project bar
 
 ### Inspections (Linting)
-**Preferences > Inspections > Ruby**
-1. Disable 'double quoted string'
-2. Disable 'unnecessary return statement'
+**Preferences > Editor >Inspections > Ruby**
+* Disable 'double quoted string'
+* Disable 'unnecessary return statement'
 
 ### Live Templates
 * Add code templates(shortcuts): Preferences > Live Templates. 
