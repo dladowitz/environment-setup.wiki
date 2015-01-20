@@ -11,7 +11,9 @@
 
 
 ## Cucumber & Capybara
-1. Install using documentation from: https://github.com/cucumber/cucumber-rails
+1. Install Cucumber using documentation from: https://github.com/cucumber/cucumber-rails
+2. Install Capybara using documentation from: https://github.com/jnicklas/capybara
+3. Add `require 'capybara/rails'` to rails_helper.rb not spec_helper.rb
 
 
 ## Annotate
