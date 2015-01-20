@@ -9,6 +9,11 @@
 `#Include Factory Girl syntax to simplify syntax from: FactoryGirl.create(:category, name: "Comedy")) to: create(:category, name: "Comedy"))`
 `config.include FactoryGirl::Syntax::Methods`
 
+
+## Cucumber & Capybara
+1. Install using documentation from: https://github.com/cucumber/cucumber-rails
+
+
 ## Annotate
 
 1. Add `gem 'annotate'` to gem file.
